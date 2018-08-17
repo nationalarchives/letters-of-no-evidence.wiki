@@ -28,7 +28,7 @@ Limitations: not all were target users and we only tested part of the process
 
 
 
-<p>User research and decisions- back end</p>
+**User research and decisions- back end**
 
 <p>There is back and forth clarifying details and not everyone wants a letter hence difficult to go straight into SW as end up with redundant stuff there </p>
 <p>We amend the InfoService form and database to have an “additional notes” field that the A&A team can copy notes into – the app will need to then be amended so that it can add this as XML to the existing block of XML . Go with this at present but check if it could break existing forms. Seems the lowest risk option </p>
