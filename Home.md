@@ -1,7 +1,5 @@
-Welcome to the letters-of-no-evidence wiki!
-
-<p>**User research - front end**</p>
-7 user interviews with people who had been through the process and willing to report back
+**User research - front end**
+<p>7 user interviews with people who had been through the process and willing to report back</p>
 
 Users primarily - one off users or can be a third party i.e. law firm doing it on someone's behalf
 
@@ -17,9 +15,9 @@ Summary of findings:
 * The email people receive is quite dense and key info is buried. Could we review this as we do the form? 
 * There were 2 interesting cases of people wanting a duplicate letter for their sibling. I.e. they want two letters addressed to different people. I’m not sure how frequently requests like this come through.  Do we need to accommodate it somehow? 
 
-Usability testing of the form 
-3 tested onsite (not familiar with the idea of non nats), 1 remotely (had been through the old process before)
-All were able to complete the form. 
+**Usability testing of the form** 
+<p>3 tested onsite (not familiar with the idea of non nats), 1 remotely (had been through the old process before)
+All were able to complete the form.</p>
 
 Limitations: not all were target users and we only tested part of the process
 
@@ -30,8 +28,7 @@ Limitations: not all were target users and we only tested part of the process
 
 
 
+<p>User research and decisions- back end</p>
 
-
-
-<p>User research - back end</p>
-<p>Decisions made</p>
+<p>There is back and forth clarifying details and not everyone wants a letter hence difficult to go straight into SW as end up with redundant stuff there </p>
+<p>We amend the InfoService form and database to have an “additional notes” field that the A&A team can copy notes into – the app will need to then be amended so that it can add this as XML to the existing block of XML . Go with this at present but check if it could break existing forms. Seems the lowest risk option </p>
