@@ -1,3 +1,5 @@
+Workflow diagram https://github.com/nationalarchives/letters-of-no-evidence/blob/master/documentation/LNE%20backend%20workflow.png
+
 **User research - front end**
 <p>7 user interviews with people who had been through the process and willing to report back</p>
 
